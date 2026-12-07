@@ -1,5 +1,5 @@
 {
-  "updated": "2026-07-11T11:04:34",
+  "updated": "2026-12-07T22:53:32",
   "seasons": [
     {
       "year": 2024,
@@ -142,6 +142,210 @@
           "name": "The Greatest Showman",
           "requests": 11,
           "pct": 2.81
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "label": "Christmas 2026 (so far)",
+      "totalRequests": 53,
+      "uniqueVisitors": 45,
+      "pageVisits": 87,
+      "peakDay": "2026-12-02",
+      "peakRequests": 15,
+      "topSong": "All I Want For Christmas is You",
+      "songs": [
+        {
+          "rank": 1,
+          "name": "All I Want For Christmas is You",
+          "requests": 6,
+          "pct": 11.32
+        },
+        {
+          "rank": 2,
+          "name": "You are a Mean One Mr Grinch",
+          "requests": 5,
+          "pct": 9.43
+        },
+        {
+          "rank": 3,
+          "name": "Blinding Lights",
+          "requests": 3,
+          "pct": 5.66
+        },
+        {
+          "rank": 4,
+          "name": "Carol of the Bells by Pentatonix",
+          "requests": 3,
+          "pct": 5.66
+        },
+        {
+          "rank": 5,
+          "name": "A Star to Follow",
+          "requests": 2,
+          "pct": 3.77
+        },
+        {
+          "rank": 6,
+          "name": "Danger Zone",
+          "requests": 2,
+          "pct": 3.77
+        },
+        {
+          "rank": 7,
+          "name": "Harry Potter",
+          "requests": 2,
+          "pct": 3.77
+        },
+        {
+          "rank": 8,
+          "name": "He Shall Reign Forevermore",
+          "requests": 2,
+          "pct": 3.77
+        },
+        {
+          "rank": 9,
+          "name": "Santa is Back in Town",
+          "requests": 2,
+          "pct": 3.77
+        },
+        {
+          "rank": 10,
+          "name": "Sleigh Ride by Pentatonix",
+          "requests": 2,
+          "pct": 3.77
+        },
+        {
+          "rank": 11,
+          "name": "Underneath the Tree",
+          "requests": 2,
+          "pct": 3.77
+        },
+        {
+          "rank": 12,
+          "name": "Uptown Funk",
+          "requests": 2,
+          "pct": 3.77
+        },
+        {
+          "rank": 13,
+          "name": "12 Pains of Christmas",
+          "requests": 1,
+          "pct": 1.89
+        },
+        {
+          "rank": 14,
+          "name": "A Million Dreams",
+          "requests": 1,
+          "pct": 1.89
+        },
+        {
+          "rank": 15,
+          "name": "Christmas Everyday",
+          "requests": 1,
+          "pct": 1.89
+        },
+        {
+          "rank": 16,
+          "name": "Christmas Tree Farm",
+          "requests": 1,
+          "pct": 1.89
+        },
+        {
+          "rank": 17,
+          "name": "Christmas Wrapping",
+          "requests": 1,
+          "pct": 1.89
+        },
+        {
+          "rank": 18,
+          "name": "Disney Princesses",
+          "requests": 1,
+          "pct": 1.89
+        },
+        {
+          "rank": 19,
+          "name": "Encanto Compilation",
+          "requests": 1,
+          "pct": 1.89
+        },
+        {
+          "rank": 20,
+          "name": "Fireflies",
+          "requests": 1,
+          "pct": 1.89
+        },
+        {
+          "rank": 21,
+          "name": "Its Beginning To Look a Lot Like Christmas",
+          "requests": 1,
+          "pct": 1.89
+        },
+        {
+          "rank": 22,
+          "name": "Its the Most Wonderful Time of the Year",
+          "requests": 1,
+          "pct": 1.89
+        },
+        {
+          "rank": 23,
+          "name": "Jingle Bells",
+          "requests": 1,
+          "pct": 1.89
+        },
+        {
+          "rank": 24,
+          "name": "Little Drummer Boy by Pentatonix",
+          "requests": 1,
+          "pct": 1.89
+        },
+        {
+          "rank": 25,
+          "name": "Mary Did You Know",
+          "requests": 1,
+          "pct": 1.89
+        },
+        {
+          "rank": 26,
+          "name": "My Favorite Things",
+          "requests": 1,
+          "pct": 1.89
+        },
+        {
+          "rank": 27,
+          "name": "Raining Tacos",
+          "requests": 1,
+          "pct": 1.89
+        },
+        {
+          "rank": 28,
+          "name": "September",
+          "requests": 1,
+          "pct": 1.89
+        },
+        {
+          "rank": 29,
+          "name": "Shake the Snow Globe",
+          "requests": 1,
+          "pct": 1.89
+        },
+        {
+          "rank": 30,
+          "name": "Star Wars Funk",
+          "requests": 1,
+          "pct": 1.89
+        },
+        {
+          "rank": 31,
+          "name": "Trolls 2 Medley",
+          "requests": 1,
+          "pct": 1.89
+        },
+        {
+          "rank": 32,
+          "name": "You Make It Feel Like Christmas",
+          "requests": 1,
+          "pct": 1.89
         }
       ]
     }

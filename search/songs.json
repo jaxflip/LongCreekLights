@@ -1301,6 +1301,38 @@
    "set": "",
    "set_slug": "",
    "tags": []
+  },
+  {
+   "title": "Hallelujah",
+   "display": "Hallelujah",
+   "artist": "Pentatonix",
+   "category": "Contemporary",
+   "slug": "hallelujah",
+   "art": "",
+   "versions": 0,
+   "group": "",
+   "group_slug": "",
+   "set": "",
+   "set_slug": "",
+   "tags": [
+    "New"
+   ]
+  },
+  {
+   "title": "Six Seven Christmas",
+   "display": "Six Seven Christmas",
+   "artist": "",
+   "category": "Novelty",
+   "slug": "sixsevenchristmas",
+   "art": "https://raw.githubusercontent.com/jaxflip/LongCreekLights/main/Six%20Seven%20Christmas.jpg",
+   "versions": 0,
+   "group": "",
+   "group_slug": "",
+   "set": "",
+   "set_slug": "",
+   "tags": [
+    "New"
+   ]
   }
  ]
 }
