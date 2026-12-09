@@ -365,6 +365,14 @@
     "Six Seven Christmas": {
       "gh": "https://raw.githubusercontent.com/jaxflip/LongCreekLights/main/Six%20Seven%20Christmas.jpg",
       "rf": "https://remote-falcon-uploads.nyc3.cdn.digitaloceanspaces.com/longcreeklights/six%20seven%20christmas.jpg"
+    },
+    "YPS Lamp On": {
+      "gh": "https://raw.githubusercontent.com/jaxflip/LongCreekLights/main/YPS%20Lamp%20On.jpg",
+      "rf": "https://remote-falcon-uploads.nyc3.cdn.digitaloceanspaces.com/longcreeklights/yps%20lamp%20on.jpg"
+    },
+    "YPS Lamp Off": {
+      "gh": "https://raw.githubusercontent.com/jaxflip/LongCreekLights/main/YPS%20Lamp%20Off.jpg",
+      "rf": "https://remote-falcon-uploads.nyc3.cdn.digitaloceanspaces.com/longcreeklights/yps%20lamp%20off.jpg"
     }
   }
 }
